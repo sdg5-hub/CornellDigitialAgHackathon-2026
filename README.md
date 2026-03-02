@@ -2,6 +2,12 @@
 
 🌱 FarmLink
 
+FarmLink was developed during the Cornell Digital Agriculture Hackathon over the course of one weekend. This project began as an exploration of how fragmented public data could be transformed into actionable insights for local food systems.
+
+Throughout the hackathon, we learned the importance of validating assumptions, understanding structural bottlenecks in food distribution, and designing solutions that complement — rather than replace — existing community knowledge.
+
+FarmLink represents both a technical prototype and a systems-level rethink of how supply and demand can be better aligned in regional agriculture.
+
 Data-Driven Demand Intelligence for Local Food Systems
 
 FarmLink is a predictive demand and distribution intelligence platform designed to reduce food waste and improve fresh food access in underserved communities. By integrating public demographic, economic, SNAP, weather, and geospatial data, FarmLink transforms fragmented signals into actionable recommendations for farmers and food hubs.
